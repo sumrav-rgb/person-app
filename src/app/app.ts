@@ -1,12 +1,19 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+// Import Component decorator from Angular core
+import { Component } from '@angular/core';
 
+// Import PersonComponent so we can use it in this template
+import { PersonComponent } from './person/person';
+
+// @Component decorator defines metadata for the root app component
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  // Add PersonComponent to imports so app.html can use app-person tag
+  imports: [PersonComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
+
+// Main App class
 export class App {
-  protected readonly title = signal('person-app');
+  title = 'person-app';
 }

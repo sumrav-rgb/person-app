@@ -1,0 +1,27 @@
+<!-- Bootstrap 4 card component to display person details -->
+<div class="card mb-3 bg-light">
+
+  <!-- Card body contains the main person information -->
+  <div class="card-body">
+
+    <!-- Display full name using Angular interpolation {{ }} -->
+    <p>{{ person.firstName }} {{ person.lastName }}</p>
+
+    <!-- Display street address -->
+    <p>{{ person.address }}</p>
+
+    <!-- Display city and province -->
+    <p>{{ person.city }}, {{ person.province }}</p>
+
+    <!-- Display phone number -->
+    <p>{{ person.phone }}</p>
+
+  </div>
+
+  <!-- Card footer displays the last updated date -->
+  <div class="card-footer">
+    <!-- Use Angular date pipe to format the date nicely -->
+    <small class="text-muted">Last updated: {{ person.lastUpdated | date:'medium' }}</small>
+  </div>
+
+</div>
